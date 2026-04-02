@@ -50,7 +50,7 @@ fin.ai/
 import requests
 
 response = requests.post(
-    "http://localhost:2222/query",
+    "http://localhost:8000/query",
     json={"question": "What were the revenue figures?"}
 )
 print(response.json()["answer"])
